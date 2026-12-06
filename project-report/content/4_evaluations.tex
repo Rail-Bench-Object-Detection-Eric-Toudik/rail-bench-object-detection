@@ -80,7 +80,8 @@ Finally, we applied the hybrid strategy to the test set and submitted the result
 
 \section{Results}
 In this section, we present and discuss the most relevant results of our experiments. An  overview of the experimental configurations and their evaluation results is provided in Appendix \ref{app:additional-results}.
-\subsection{\acrshort{yolo}11 Baseline and Sliced Inference}
+
+\subsection{YOLO11 Baseline and Sliced Inference}
 The initial \acrshort{yolo}11s baseline achieved an AP hard of 14.60\%. Using basic augmentation improved performance to 17.28\%. Additional blur and motion blur augmentations did not provide further improvements but instead led to a slight decrease in AP. Therefore, these augmentations were not used in subsequent experiments. Applying \acrshort{sahi} only during inference showed varying results depending on the slicing configuration (see \cref{tab:sahi_slice_dimensions}).
 
 
